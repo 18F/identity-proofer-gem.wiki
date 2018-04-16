@@ -1,8 +1,8 @@
-The IdV Flow is responsible for all routing, view logic and data collection to support proofing identities. At the appropriate place in the flow (after collecting the profile), it calls into the [Proofer Logic](#proofer-logic) with the applicant data and handles the results. There will be a dependency between the flow and the [Proofer Logic](#proofer-logic) to coordinate the necessary steps when the proofer asks for more information.
+The IdV Flow is responsible for all routing, view logic and data collection to support proofing identities. At the appropriate place in the flow (after collecting the profile), it calls into the [Proofer Logic](Proofer-Logic) with the applicant data and handles the results. There will be a dependency between the flow and the [Proofer Logic](Proofer-Logic) to coordinate the necessary steps when the proofer asks for more information.
 
 ## Example Logic
 - proofing flow
-  - call into [Proofer Logic](#proofer-logic) with the applicant data
+  - call into [Proofer Logic](Proofer-Logic) with the applicant data
   - evaluate the result
   - update the IdV state for the user
   - redirect to the next step
